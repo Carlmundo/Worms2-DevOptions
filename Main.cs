@@ -45,9 +45,9 @@ namespace W2_DevMode
 
                 //Weapons
                 {0x1170B8, 0x63}, //Stock
-                {0x1170C4, 0x64}, //Weapon delay
+                {0x1170C4, 0x63}, //Weapon delay
                 {0x1170D0, 0x3C}, //Retreat time
-                {0x1170DC, 0x64}, //Total ammo in a crate
+                {0x1170DC, 0x63}, //Total ammo in a crate
                 {0x1170E8, 0xFF}, //Bullet count
                 {0x1170F4, 0x64}, //Appears in crates (%)
                 {0x117100, 0xFF}, //Weapon damage
