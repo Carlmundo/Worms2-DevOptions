@@ -52,7 +52,7 @@ namespace W2_DevMode
                 {0x1170F4, 0x64}, //Appears in crates (%)
                 {0x117100, 0xFF}, //Weapon damage
                 {0x11710C, 0xFF}, //Blast power
-                {0x117118, 0xFF}, //Explosion bias
+                {0x117118, 0x64}, //Explosion bias
                 {0x117124, 0x10}, //Homing delay (milliseconds) (Byte 1)
                 {0x117125, 0x27}, //Homing delay (milliseconds) (Byte 2)
                 {0x117130, 0x10}, //Homing time (milliseconds) (Byte 1)
