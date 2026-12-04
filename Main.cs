@@ -115,7 +115,7 @@ namespace W2_DevMode
                 {0x1170D0, 0x7F}, //Retreat time
                 {0x1170DC, 0xFF}, //Total ammo in a crate
                 {0x1170E8, 0xFF}, //Bullet count
-                {0x1170F4, 0x64}, //Appears in crates (%)
+                {0x1170F4, 0xFF}, //Appears in crates (%)
                 {0x117100, 0xFF}, //Weapon damage
                 {0x11710C, 0xFF}, //Blast power
                 {0x117118, 0xFF}, //Explosion bias
